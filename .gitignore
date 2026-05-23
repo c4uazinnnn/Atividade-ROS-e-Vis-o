@@ -1,0 +1,30 @@
+# ROS 2 / colcon
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE e SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Utilitários locais (não fazem parte da entrega)
+scripts/
